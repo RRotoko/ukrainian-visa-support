@@ -3,7 +3,9 @@
 Static prototype of the Figma design "Ukrainian Visa Support – WEB" (4 desktop frames, 1440 px).
 No build step and no dependencies: plain HTML, one CSS file, one small JS file.
 
-## Open it
+**Live:** https://rrotoko.github.io/ukrainian-visa-support/ (GitHub Pages, hidden from search engines with `noindex`)
+
+## Open it locally
 
 Double-click `index.html`, or serve the folder from the repo root (fonts and photos load the same either way):
 
